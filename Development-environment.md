@@ -1,6 +1,6 @@
 For this project, I will use:
 * A Raspberry Pi 3B+ running Raspbian (with WiringPi installed)
-* Python
+* Python 3.8
 * PyCharm
 * GitHub for hosting my repository but also as CI/CD tool and issue tracking system to easily make public anything related to this project
 * Freenove Ultimate Starter Kit for Raspberry Pi : various sensors and electronic components
