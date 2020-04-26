@@ -1,7 +1,7 @@
 For this project, I will use:
 * A Raspberry Pi 3B+ running Raspbian (with WiringPi installed)
 * Python 3.8
-* PyCharm
+* PyCharm (Professional edition for its remote de development features)
 * GitHub for hosting my repository but also as CI/CD tool and issue tracking system to easily make public anything related to this project
 * Freenove Ultimate Starter Kit for Raspberry Pi
     * A breadboard
