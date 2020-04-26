@@ -10,4 +10,4 @@
 * As a user I want to remotely monitor the temperature in my greenhouse.
 * As a user I want to be remotely alerted when the temperature in my greenhouse is outside of predefined bounds.
 * As a user I want to see as much information as available. (A faulty sensor shouldn't stop the application).
-* As a user I want to be notified of a faulty sensor so that I can replace/repare it.
+* As a user I want to be notified of a faulty sensor so that I can replace/repair it.
